@@ -8,8 +8,7 @@
 
     <title>Shaurya Pandey | Portfolio</title>
 
-    <meta name="description"
-        content="Portfolio of Shaurya Pandey - Java Full Stack Developer & Data Science Enthusiast">
+    <meta name="description" content="Portfolio of Shaurya Pandey - MERN Stack Developer & Data Science Enthusiast">
 
     <link rel="stylesheet" href="style.css">
 
@@ -24,16 +23,24 @@
 
     <!-- Font Awesome -->
 
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
 </head>
 
 <body>
 
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
     <!-- Background -->
 
     <div class="bg-animation"></div>
+
+    <!-- Custom Glowing Cursor Follower -->
+    <div class="cursor-glow" id="cursor-glow"></div>
 
     <!-- ========================= -->
     <!-- Header -->
@@ -53,6 +60,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certificates</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -73,7 +81,7 @@
             </h1>
 
             <h2>
-                Java Full Stack Developer
+                MERN Stack Developer
             </h2>
 
             <p class="hero-description">
@@ -98,29 +106,52 @@
 
             <div class="hero-social">
 
-                <a href="https://github.com/shauryapandey2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
-                <i class="fab fa-github"></i>
+                <a href="https://github.com/shauryapandey2005" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub Profile">
+                    <i class="fab fa-github"></i>
                 </a>
 
-                <a href="https://www.linkedin.com/in/shaurya-pandey-19800a346/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                <i class="fab fa-linkedin-in"></i>
+                <a href="https://leetcode.com/u/je4gD9X6Pe/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LeetCode Profile" title="LeetCode">
+                    <i class="fas fa-code"></i>
                 </a>
 
-                <a href="https://www.instagram.com/shaurya_pandey.05?igsh=Mnd3ajA5aGI5Zjhw" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
-                <i class="fab fa-instagram"></i>
+                <a href="https://www.linkedin.com/in/shaurya-pandey-19800a346/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <i class="fab fa-linkedin-in"></i>
                 </a>
 
-                <a href="mailto:shauryapandey2005@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
-                <i class="fas fa-envelope"></i>
+                <a href="https://www.instagram.com/shaurya_pandey.05?igsh=Mnd3ajA5aGI5Zjhw" target="_blank"
+                    rel="noopener noreferrer" aria-label="Instagram Profile">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="mailto:shauryapandey2005@gmail.com" target="_blank" rel="noopener noreferrer"
+                    aria-label="Email">
+                    <i class="fas fa-envelope"></i>
                 </a>
 
             </div>
         </div>
 
         <div class="hero-right">
-
-            <div class="profile-card">
-                <img src="images/SPlogo.jpg" alt="Shaurya Pandey">
+            <div class="hero-avatar-wrapper">
+                <div class="profile-card">
+                    <img src="images/SPlogo.jpg" alt="Shaurya Pandey">
+                </div>
+                <!-- Floating 3D Tech Badges -->
+                <div class="floating-badge badge-1">
+                    <i class="fab fa-java"></i> Java
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fas fa-leaf"></i> MERN
+                </div>
+                <div class="floating-badge badge-3">
+                    <i class="fab fa-react"></i> React
+                </div>
+                <div class="floating-badge badge-4">
+                    <i class="fab fa-js"></i> JavaScript
+                </div>
             </div>
         </div>
 
@@ -140,8 +171,7 @@
 
         <div class="about-container">
             <div class="about-text">
-                <span style="color: #6c63ff;"><h1>Hello....<i class="fas fa-handshake"></i></h1></span>
-                <BR>
+                <h1 style="color: var(--primary); margin-bottom: 24px;">Hello.... <i class="fas fa-handshake"></i></h1>
 
                 <p>
                     I'm <strong>Shaurya Pandey</strong>, a passionate
@@ -155,35 +185,30 @@
                     continuously learning new tools and frameworks.
                 </p>
                 <p>
-                    Currently I'm focused on Java Full Stack Development,
-                    React, Spring Boot, Python, and SQL while preparing
+                    Currently I'm focused on MERN Stack Development,
+                    React, Node.js, Python, and SQL while preparing
                     for Software Development internships.
                 </p>
 
                 <div class="about-info">
 
-
                     <div>
-                        <strong>Name <i class="fas fa-user"></i></strong>
+                        <strong><i class="fas fa-user"></i> Name</strong>
                         <span>Shaurya Pandey</span>
                     </div>
 
                     <div>
-                        <strong>Degree  <i class="fas fa-graduation-cap"></i></strong>
+                        <strong><i class="fas fa-graduation-cap"></i> Degree</strong>
                         <span>B.Tech CSE (Data Science)</span>
                     </div>
 
                     <div>
-                        <strong>Location <i class="fas fa-map-marker-alt"></i></strong>
+                        <strong><i class="fas fa-map-marker-alt"></i> Location</strong>
                         <span>India</span>
                     </div>
 
                     <div>
-                        <strong>Email
-                            <a href="mailto:shauryapandey2005@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                            </a>
-                        </strong>
+                        <strong><i class="fas fa-envelope"></i> Email</strong>
                         <span>shauryapandey2005@gmail.com</span>
                     </div>
 
@@ -199,8 +224,8 @@
         </div>
 
     </section>
-<!-- next section starts from here -->
-     <!-- ========================= -->
+    <!-- next section starts from here -->
+    <!-- ========================= -->
     <!-- Skills -->
     <!-- ========================= -->
 
@@ -238,16 +263,11 @@
             </div>
 
             <div class="skill-card">
-                <h3><i class="fa-solid fa-server"></i> Backend</h3>
+                <h3><i class="fa-solid fa-server"></i> Backend & Cloud</h3>
 
                 <div class="skill">
                     <p>Java</p>
                     <div class="progress"><span style="width:88%"></span></div>
-                </div>
-
-                <div class="skill">
-                    <p>Spring Boot</p>
-                    <div class="progress"><span style="width:75%"></span></div>
                 </div>
 
                 <div class="skill">
@@ -256,8 +276,18 @@
                 </div>
 
                 <div class="skill">
+                    <p>Express.js</p>
+                    <div class="progress"><span style="width:80%"></span></div>
+                </div>
+
+                <div class="skill">
                     <p>REST API</p>
                     <div class="progress"><span style="width:80%"></span></div>
+                </div>
+
+                <div class="skill">
+                    <p>AWS</p>
+                    <div class="progress"><span style="width:75%"></span></div>
                 </div>
             </div>
 
@@ -362,91 +392,93 @@
 
     <!-- Experience 3 -->
 
-<section id="experience" class="experience">
+    <section id="experience" class="experience">
 
-    <div class="section-title">
-        <h2>Experience</h2>
-        <span></span>
-    </div>
+        <div class="section-title">
+            <h2>Experience</h2>
+            <span></span>
+        </div>
 
-    <!-- Experience 1 -->
-    <div class="experience-card">
-        <i class="fa-solid fa-chart-line"></i>
-        <h3>Data Science Intern</h3>
-        <h4>SyntecxHub | Remote</h4>
-        <p><strong>Duration:</strong> 06 Feb 2026 – 06 Mar 2026</p>
-        <ul class="experience-list">
-            <li>
-                Executed <strong>4 comprehensive data analysis projects</strong>
-                (NumPy Data Explorer, Titanic EDA, Sales Analysis, and IPL Data Analysis)
-                using Python and Excel, creating <strong>10+ data visualizations</strong>.
-            </li>
+        <!-- Experience 1 -->
+        <div class="experience-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Data Science Intern</h3>
+            <h4>SyntecxHub | Remote</h4>
+            <p><strong>Duration:</strong> 06 Feb 2026 – 06 Mar 2026</p>
+            <ul class="experience-list">
+                <li>
+                    Executed <strong>4 comprehensive data analysis projects</strong>
+                    (NumPy Data Explorer, Titanic EDA, Sales Analysis, and IPL Data Analysis)
+                    using Python and Excel, creating <strong>10+ data visualizations</strong>.
+                </li>
 
-            <li>
-                Processed and analyzed <strong>10,000+ records</strong>, leveraging
-                advanced NumPy operations to reduce data inconsistencies by
-                <strong>up to 30%</strong> and improve computation efficiency by
-                <strong>approximately 40%</strong>.
-            </li>
-        </ul>
-    </div>
-<BR>
-    <!-- Experience 2 -->
-    <div class="experience-card">
-        <i class="fa-solid fa-code-branch"></i>
-        <h3>Open Source Contributor</h3>
-        <h4>GirlScript Summer of Code (GSSoC) 2026</h4>
-        <p><strong>Role:</strong> Contributor</p>
+                <li>
+                    Processed and analyzed <strong>10,000+ records</strong>, leveraging
+                    advanced NumPy operations to reduce data inconsistencies by
+                    <strong>up to 30%</strong> and improve computation efficiency by
+                    <strong>approximately 40%</strong>.
+                </li>
+            </ul>
+        </div>
 
-        <ul class="experience-list">
-            <li>
-                Actively contributing to open-source projects by developing
-                new features and resolving bugs.
-            </li>
+        <!-- Experience 2 -->
+        <div class="experience-card">
+            <i class="fa-solid fa-code-branch"></i>
+            <h3>Open Source Contributor</h3>
+            <h4>GirlScript Summer of Code (GSSoC) 2026</h4>
+            <p><strong>Role:</strong> Contributor</p>
 
-            <li>
-                Optimizing full-stack applications using
-             <strong>React, Node.js, Express.js, and MongoDB.</strong>
-            </li>
+            <ul class="experience-list">
+                <li>
+                    Actively contributing to open-source projects by developing
+                    new features and resolving bugs.
+                </li>
 
-            <li>
-                Collaborating with developers through Git and GitHub,
-                following industry-standard development workflows.
-            </li>
-        </ul>
+                <li>
+                    Optimizing full-stack applications using
+                    <strong>React, Node.js, Express.js, and MongoDB.</strong>
+                </li>
 
-    </div>
-<BR>
-    <!-- Experience 3 -->
-<div class="experience-card">
+                <li>
+                    Collaborating with developers through Git and GitHub,
+                    following industry-standard development workflows.
+                </li>
+            </ul>
 
-    <i class="fa-solid fa-server"></i>
-    <h3>Backend Developer Intern</h3>
-    <h4>Qskill | Remote</h4>
-    <p><strong>Duration:</strong> 04 Jun 2026 – 04 Jul 2026</p>
-    <ul class="experience-list">
-        <li>
-            Designed and developed <strong>2 full-stack web applications</strong>:
-            <strong>Job Portal Management System</strong> and
-            <strong>Event Management System</strong>.
-        </li>
-        <li>
-            Built scalable backend services using
-            <strong>Node.js, Express.js, MongoDB, and REST APIs</strong>,
-            implementing authentication, CRUD operations, and secure database integration.
-        </li>
-        <li>
-            Developed responsive frontend interfaces using
-            <strong>HTML, CSS, JavaScript, and React</strong>, ensuring seamless communication with backend APIs.
-        </li>
-        <li>
-            Collaborated using <strong>Git and GitHub</strong> while following modern full-stack development practices and clean code principles.
-        </li>
-    </ul>
+        </div>
 
-</div>
+        <!-- Experience 3 -->
+        <div class="experience-card">
 
-</section>
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend Developer Intern</h3>
+            <h4>Qskill | Remote</h4>
+            <p><strong>Duration:</strong> 04 Jun 2026 – 04 Jul 2026</p>
+            <ul class="experience-list">
+                <li>
+                    Designed and developed <strong>2 full-stack web applications</strong>:
+                    <strong>Job Portal Management System</strong> and
+                    <strong>Event Management System</strong>.
+                </li>
+                <li>
+                    Built scalable backend services using
+                    <strong>Node.js, Express.js, MongoDB, and REST APIs</strong>,
+                    implementing authentication, CRUD operations, and secure database integration.
+                </li>
+                <li>
+                    Developed responsive frontend interfaces using
+                    <strong>HTML, CSS, JavaScript, and React</strong>, ensuring seamless communication with backend
+                    APIs.
+                </li>
+                <li>
+                    Collaborated using <strong>Git and GitHub</strong> while following modern full-stack development
+                    practices and clean code principles.
+                </li>
+            </ul>
+
+        </div>
+
+    </section>
 
 
     <!-- ========================= -->
@@ -464,33 +496,54 @@
             <div class="certificate-card">
                 <i class="fa-solid fa-trophy"></i>
                 <h3>Academic Excellence Award</h3>
-                <p>Received the <strong>Academic Excellence Award</strong> for two consecutive academic years (2023–24 and 2024–25) for outstanding academic performance.</p>
+                <p>Received the <strong>Academic Excellence Award</strong> for two consecutive academic years (2023–24
+                    and 2024–25) for outstanding academic performance.</p>
             </div>
 
             <div class="certificate-card">
                 <i class="fa-solid fa-chart-column"></i>
                 <h3>Data Science Internship</h3>
-                <p>Completed a Data Science Internship at <strong>SyntecxHub</strong> (Feb–Mar 2026), gaining hands-on experience in data analysis, data preprocessing, and data visualization.</p>
+                <p>Completed a Data Science Internship at <strong>SyntecxHub</strong> (Feb–Mar 2026), gaining hands-on
+                    experience in data analysis, data preprocessing, and data visualization.</p>
+                <a href="certificates/syntecxhub-datascience-certificate.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline cert-btn">View Certificate</a>
             </div>
 
             <div class="certificate-card">
                 <i class="fa-solid fa-circle-check"></i>
-                <h3>Java Full Stack Development</h3>
                 <h3>micro1 AI Interview Certification</h3>
-           <p>Certified as a <strong>Full Stack Developer Intern</strong> after successfully passing the AI Interview conducted by <strong>micro1</strong>.</p>
-           <p><strong>Date:</strong> April 14, 2026</p>
+                <p>Certified as a <strong>Full Stack Developer Intern</strong> after successfully passing the AI
+                    Interview conducted by <strong>micro1</strong>.</p>
+                <p><strong>Date:</strong> April 14, 2026</p>
+                <a href="certificates/micro1-ai-interview-certificate.jpg" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline cert-btn">View Certificate</a>
             </div>
 
             <div class="certificate-card">
                 <i class="fa-solid fa-robot"></i>
                 <h3>AI Agents Workshop</h3>
-                <p>Successfully completed a workshop on <strong>AI Agents using UiPath</strong>, organized by GeeksforGeeks in collaboration with UiPath.</p>
+                <p>Successfully completed a workshop on <strong>AI Agents using UiPath</strong>, organized by
+                    GeeksforGeeks in collaboration with UiPath.</p>
+                <a href="certificates/uipath-ai-agents-certificate.png" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline cert-btn">View Certificate</a>
             </div>
 
             <div class="certificate-card">
                 <i class="fa-solid fa-laptop-code"></i>
                 <h3>Project Presentations</h3>
-                <p>Successfully presented and demonstrated the <strong>Intervu AI</strong> and <strong>Hotel Management System</strong> projects, showcasing full-stack development, problem-solving, and presentation skills.</p>
+                <p>Successfully presented and demonstrated the <strong>Intervu AI</strong> and <strong>Hotel Management
+                        System</strong> projects, showcasing full-stack development, problem-solving, and presentation
+                    skills.</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fa-solid fa-award"></i>
+                <h3>Back-End Development Internship</h3>
+                <p>Completed the <strong>QSkill</strong> virtual internship program in Back-End Development (1 June – 1
+                    July 2026).</p>
+                <p><strong>ID:</strong> qsbckd2606457 &bull; <strong>Date:</strong> July 10, 2026</p>
+                <a href="certificates/qskill-backend-certificate.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline cert-btn">View Certificate</a>
             </div>
 
 
@@ -540,10 +593,62 @@
             <span></span>
         </div>
 
+        <!-- Project Category Filters -->
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="ai">AI & Data</button>
+        </div>
+
         <div class="projects-grid">
 
             <!-- Project 1 -->
-            <article class="project-card">
+            <article class="project-card" data-category="ai fullstack">
+
+                <div class="project-image">
+                    <img src="images/vloxai.jpg" alt="VloxAI: AI-Powered Blog and Vlog Content Studio">
+                </div>
+
+                <div class="project-content">
+
+                    <h3>VloxAI: AI-Powered Blog and Vlog Content Studio</h3>
+
+                    <p>
+                        Full-stack MERN content studio with two Gemini-powered copilots (blog outlines, SEO tags &amp;
+                        fact-checking; shot lists, captions &amp; B-roll), a multi-track video timeline editor with a
+                        custom Edit Decision List engine, Clerk authentication, and a route-reactive Three.js
+                        background.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>Gemini API</span>
+                        <span>Three.js</span>
+                        <span>Clerk</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn">
+                            <i class="fab fa-github"></i>
+                            GitHub
+                        </a>
+
+                        <a href="#" class="btn btn-outline">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                            Live Demo
+                        </a>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-category="ai fullstack">
 
                 <div class="project-image">
                     <img src="images/Intervu.jpeg" alt="Interview AI Project">
@@ -582,8 +687,8 @@
 
             </article>
 
-            <!-- Project 2 -->
-            <article class="project-card">
+            <!-- Project 3 -->
+            <article class="project-card" data-category="web">
 
                 <div class="project-image">
                     <img src="images/hotel.jpeg" alt="Hotel Management System">
@@ -620,8 +725,8 @@
 
             </article>
 
-            <!-- Project 3 -->
-            <article class="project-card">
+            <!-- Project 4 -->
+            <article class="project-card" data-category="fullstack">
 
                 <div class="project-image">
                     <img src="images/jobapp.jpeg" alt="job application portal">
@@ -632,8 +737,8 @@
                     <h3>Job Application Portal</h3>
 
                     <p>
-                       A full-stack web application built with the MERN stack (MongoDB, Express, React, Node.js)
-                       that allows users to seamlessly browse, search, and apply for jobs.
+                        A full-stack web application built with the MERN stack (MongoDB, Express, React, Node.js)
+                        that allows users to seamlessly browse, search, and apply for jobs.
                     </p>
 
                     <div class="tech-stack">
@@ -661,8 +766,8 @@
 
             </article>
 
-            <!-- Project 4 -->
-            <article class="project-card">
+            <!-- Project 5 -->
+            <article class="project-card" data-category="web">
 
                 <div class="project-image">
                     <img src="images/finance.jpeg" alt="Sales Analysis">
@@ -672,7 +777,8 @@
 
                     <h3>React-finance-UI</h3>
 
-                    <p>A modern, responsive, and interactive frontend application designed to help users track their financial health. This project evaluates core UI/UX principles,
+                    <p>A modern, responsive, and interactive frontend application designed to help users track their
+                        financial health. This project evaluates core UI/UX principles,
                         component-driven architecture, global state management, and data visualization. </p>
 
                     <div class="tech-stack">
@@ -698,8 +804,8 @@
 
             </article>
 
-            <!-- Project 5 -->
-            <article class="project-card">
+            <!-- Project 6 -->
+            <article class="project-card" data-category="web">
 
                 <div class="project-image">
                     <img src="images/portfo.jpeg" alt="Portfolio Website">
@@ -719,12 +825,7 @@
                         <span>CSS</span>
                         <span>JavaScript</span>
                     </div>
-                    <BR>
-                        <BR>
-                            <BR>
-                                <BR>
-                                    <BR>
-                                        <BR>
+
                     <div class="project-buttons">
                         <a href="#" class="btn">
                             <i class="fab fa-github"></i>
@@ -741,8 +842,8 @@
 
             </article>
 
-            <!-- Project 6 -->
-            <article class="project-card">
+            <!-- Project 7 -->
+            <article class="project-card" data-category="fullstack">
 
                 <div class="project-image">
                     <img src="images/eventmange.jpeg" alt="Weather App">
@@ -753,8 +854,10 @@
                     <h3>Event Management system</h3>
 
                     <p>
-                        A robust full-stack web application designed to streamline the process of creating, managing, and discovering community events. Built with the MERN stack,
-                         this platform provides secure user authentication, role-based access control, and a seamless RSVP workflow. 🚀
+                        A robust full-stack web application designed to streamline the process of creating, managing,
+                        and discovering community events. Built with the MERN stack,
+                        this platform provides secure user authentication, role-based access control, and a seamless
+                        RSVP workflow. 🚀
                     </p>
 
                     <div class="tech-stack">
@@ -768,7 +871,8 @@
                     </div>
 
                     <div class="project-buttons">
-                        <a href="https://github.com/shauryapandey2005/Event-management-backend" target="_blank"rel="noopener noreferrer" class="btn">
+                        <a href="https://github.com/shauryapandey2005/Event-management-backend" target="_blank"
+                            rel="noopener noreferrer" class="btn">
                             <i class="fab fa-github"></i>
                             GitHub
                         </a>
@@ -782,7 +886,7 @@
         </div>
     </section>
 
-        <!-- ========================= -->
+    <!-- ========================= -->
     <!-- Resume -->
     <!-- ========================= -->
 
@@ -860,19 +964,28 @@
 
                 <div class="social-icons">
 
-                    <a href="#">
+                    <a href="https://github.com/shauryapandey2005" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
 
-                    <a href="#">
+                    <a href="https://leetcode.com/u/je4gD9X6Pe/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LeetCode" title="LeetCode">
+                        <i class="fas fa-code"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shaurya-pandey-19800a346/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                     </a>
 
-                    <a href="#">
+                    <a href="https://www.instagram.com/shaurya_pandey.05" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
                         <i class="fab fa-instagram"></i>
                     </a>
 
-                    <a href="#">
+                    <a href="mailto:shauryapandey2005@gmail.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
 
@@ -882,24 +995,13 @@
 
             <form class="contact-form">
 
-                <input
-                    type="text"
-                    placeholder="Your Name"
-                    required>
+                <input type="text" placeholder="Your Name" required>
 
-                <input
-                    type="email"
-                    placeholder="Email Address"
-                    required>
+                <input type="email" placeholder="Email Address" required>
 
-                <input
-                    type="text"
-                    placeholder="Subject">
+                <input type="text" placeholder="Subject">
 
-                <textarea
-                    rows="6"
-                    placeholder="Write your message..."
-                    required></textarea>
+                <textarea rows="6" placeholder="Write your message..." required></textarea>
 
                 <button type="submit" class="btn">
 
@@ -925,26 +1027,35 @@
 
             <p>
 
-                Java Full Stack Developer • Data Science Enthusiast
+                MERN Stack Developer • Data Science Enthusiast
 
             </p>
 
             <div class="footer-social">
 
-                <a href="#">
+                <a href="https://github.com/shauryapandey2005" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
                     <i class="fab fa-github"></i>
                 </a>
 
-                <a href="#">
+                <a href="https://leetcode.com/u/je4gD9X6Pe/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LeetCode" title="LeetCode">
+                    <i class="fas fa-code"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/shaurya-pandey-19800a346/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn">
                     <i class="fab fa-linkedin"></i>
                 </a>
 
-                <a href="#">
+                <a href="https://www.instagram.com/shaurya_pandey.05" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram">
                     <i class="fab fa-instagram"></i>
                 </a>
 
-                <a href="#">
-                    <i class="fab fa-twitter"></i>
+                <a href="mailto:shauryapandey2005@gmail.com" target="_blank" rel="noopener noreferrer"
+                    aria-label="Email">
+                    <i class="fas fa-envelope"></i>
                 </a>
 
             </div>
@@ -966,6 +1077,9 @@
         <i class="fas fa-arrow-up"></i>
 
     </a>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
 
     <!-- JavaScript -->
 
